@@ -1,0 +1,8 @@
+playwright
+pandas
+numpy
+scikit-learn
+nltk
+vaderSentiment
+snscrape
+jupyter
